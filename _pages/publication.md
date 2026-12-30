@@ -187,8 +187,8 @@ function myFunction() {
   <p style='text-align: justify;'>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
     <li> 
-      <p class="p_main"> <b>Kamaljyoti Nath</b>, Khemraj Shukla, Victor C. Tsai, Umair bin Waheed, Christian Huber, Omer Alpak, Chuen-Song Chen, Ligang Lu, Amik St-Cyr
-   (2025) <a target="_blank" rel="noopener noreferrer" href = "https://arxiv.org/abs/2504.10720"> Leveraging Deep Operator Networks (DeepONet) for Acoustic Full Waveform Inversion (FWI) </a>
+      <p class="p_main"> <b>Kamaljyoti Nath</b>, Khemraj Shukla, Umair bin Waheed, Faruk Omer Alpak, Chuen-Song Chen, Ligang Lu, Amik St-Cyr
+   (2026) <a target="_blank" rel="noopener noreferrer" href = "https://arxiv.org/abs/2504.10720"> Leveraging Deep Operator Networks (DeepONet) for Acoustic Full Waveform Inversion (FWI) </a>
       </p>
     </li> 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
